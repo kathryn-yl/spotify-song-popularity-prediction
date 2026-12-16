@@ -2,7 +2,7 @@
 
 Can a song's audio features (energy, loudness, danceability and so on) predict how popular it will be on Spotify? This project compares six machine-learning models against a naive baseline, tests whether PCA helps, and then uses a linear program to find the feature mix the model scores as most popular.
 
-Team project for BA305 at Boston University. Everything is in one Google Colab notebook: [`Final Project Code.ipynb`](Final%20Project%20Code.ipynb).
+Everything is in one Google Colab notebook: [`Final Project Code.ipynb`](Final%20Project%20Code.ipynb).
 
 ## Results
 
